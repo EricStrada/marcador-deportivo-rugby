@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "Scoreboard.cpp"
+        "ScoreboardLink.cpp"
+        "Storage.cpp"
+        "StatusLeds.cpp"
+        "LedDisplay.cpp"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        RugbyCommon
+        nvs_flash
+        driver
+        esp_timer
+        esp_wifi
+        esp_event
+        esp_netif
+)
